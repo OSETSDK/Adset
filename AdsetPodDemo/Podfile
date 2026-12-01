@@ -1,0 +1,22 @@
+source 'https://github.com/OSETSDK/Adset.git'
+source 'https://cdn.cocoapods.org/'
+
+platform :ios, '15.0'
+project 'AdsetPodDemo.xcodeproj'
+use_frameworks! :linkage => :static
+
+target 'AdsetPodDemo' do
+  pod 'Adset', '8.0.0.0', :source => 'https://github.com/OSETSDK/Adset.git'
+end
+
+post_install do |installer|
+  minimum_ios = Gem::Version.new('15.0')
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      deployment_target = config.build_settings['IPHONEOS_DEPLOYMENT_TARGET']
+      if deployment_target.nil? || Gem::Version.new(deployment_target) < minimum_ios
+        config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'
+      end
+    end
+  end
+end

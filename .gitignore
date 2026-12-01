@@ -1,0 +1,11 @@
+.DS_Store
+
+# Demo local dependencies and build state
+**/Pods/
+**/build/
+**/DerivedData/
+**/xcuserdata/
+*.xcuserstate
+**/private-archives/
+*.xcarchive/
+*.dSYM/

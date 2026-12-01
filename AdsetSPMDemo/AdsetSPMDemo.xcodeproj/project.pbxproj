@@ -1,0 +1,671 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0456CF782D87096C19215454 /* OSETDemoTheme.m in Sources */ = {isa = PBXBuildFile; fileRef = B33AFAB004C82BA6FC101210 /* OSETDemoTheme.m */; };
+		0DE5D4D084A80FCD069346FB /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 477542DC2F89D7D121509E50 /* ViewController.m */; };
+		315BB68D836E3850222957CA /* OSETDemoFeedAdCell.m in Sources */ = {isa = PBXBuildFile; fileRef = DA9558480AC7F89691E228C1 /* OSETDemoFeedAdCell.m */; };
+		31691F5D9DBD17A4DFF1808D /* OSETDemoConfig.m in Sources */ = {isa = PBXBuildFile; fileRef = 4FC92A637AF6DB5985FB617B /* OSETDemoConfig.m */; };
+		371D5E7A911E8AEE4C32956F /* DemoNativeViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = AE7C0A32CC2C5AD47217AB55 /* DemoNativeViewCell.m */; };
+		3C351CE46696D3D938677D5B /* RewardVideoViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 0A7B99873CBABFBD3B7D067C /* RewardVideoViewController.m */; };
+		3EDAA64F2D9B92DE535BE627 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = FED70465EFA08430EDCDA384 /* SceneDelegate.m */; };
+		518374E4900675B46A657ABE /* OSETDemoFeedViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 599F4B2735A3F5E575444D47 /* OSETDemoFeedViewController.m */; };
+		525766CF6AB394E3C75A0CB3 /* SplashViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 28A6A3E5F42BED1E4B74F737 /* SplashViewController.m */; };
+		52B5544C47A3320630EBF46E /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = D484E5DF235795458DD6B622 /* AppDelegate.m */; };
+		57F79CD8790769C5E94FB3F2 /* OSETDemoSettingsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 6C4094CDBE9AE63566CF0EEA /* OSETDemoSettingsViewController.m */; };
+		646D65C3E0D817E17D5AFFC1 /* NativeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = CDBFB22DE46B07496577E3FF /* NativeViewController.m */; };
+		6E60DBCD4FC8A93F60AB4A37 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 473A80CDA92253731789CAF4 /* Main.storyboard */; };
+		7964B045BCF1A0804AF0C171 /* NativeDataViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = ACA32D078ED3EC04C5ED2D92 /* NativeDataViewController.m */; };
+		83B2380162BE0EDB82FDD147 /* InterstitialViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 583843C7918BAAB23F5B4EFA /* InterstitialViewController.m */; };
+		894D1ABA8A490879F4A5A31F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 61F2386561EFE52BD7204F62 /* Assets.xcassets */; };
+		8C205F9B7C6D8F9DF4960F77 /* OSETSplashBottomView.m in Sources */ = {isa = PBXBuildFile; fileRef = 4D705C46CBE1052D99D8C8BB /* OSETSplashBottomView.m */; };
+		96D557C770628A65DA9EDF82 /* OSETDemoFeedCell.m in Sources */ = {isa = PBXBuildFile; fileRef = D552C00F3F1B73EFDFE73DFE /* OSETDemoFeedCell.m */; };
+		9E6DDD7789A91D697698D78D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 122FD361562653CDFA7CD3CF /* LaunchScreen.storyboard */; };
+		A1EFDF4C28DFC9C47C1D4C59 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = F7455BACA4502E4CD8A594DD /* main.m */; };
+		B2BE44148739D4F55E3EB98F /* OSETDemoTabBarController.m in Sources */ = {isa = PBXBuildFile; fileRef = E9E44BEA8A6AA46F4E516C96 /* OSETDemoTabBarController.m */; };
+		B5E72FCB096350438AB0A334 /* SwiftViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CB8F07B8953174B0C092C3B /* SwiftViewController.swift */; };
+		B912C62F6D348046337776EE /* Adset in Frameworks */ = {isa = PBXBuildFile; productRef = A61A1AC6205D2002E6D027C1 /* Adset */; };
+		BB4D87F8802588D4619F5ECB /* OSETDemoEventLogView.m in Sources */ = {isa = PBXBuildFile; fileRef = 9C29E780E977FE6E4869F26A /* OSETDemoEventLogView.m */; };
+		CC92D53BBF3637FCF9FB533D /* BannerViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = B17C0DC2CBAA1A084A407542 /* BannerViewController.m */; };
+		DE0D9F6E36BF56E72576037F /* OSETDemoSlotPresets.m in Sources */ = {isa = PBXBuildFile; fileRef = B9AB018731FE3D561A779CB1 /* OSETDemoSlotPresets.m */; };
+		EA36EB395BC2AC54D76EBEA0 /* OSETDemoRemoteImageView.m in Sources */ = {isa = PBXBuildFile; fileRef = 2766F4DBBC4EDFCE881A2D10 /* OSETDemoRemoteImageView.m */; };
+		F33011EC7A09725D88DFB18C /* OSETDemoSettingItem.m in Sources */ = {isa = PBXBuildFile; fileRef = 0D7CF1B9BE8BD47F11691043 /* OSETDemoSettingItem.m */; };
+		F9240D9DE36C5970F201C271 /* BaseViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = B04CC1D88A7873CCA1FFF7CF /* BaseViewController.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0989F89A8A5E74CC6F6BD6C3 /* OSETDemoSettingItem.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = OSETDemoSettingItem.h; sourceTree = "<group>"; };
+		0A7B99873CBABFBD3B7D067C /* RewardVideoViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = RewardVideoViewController.m; sourceTree = "<group>"; };
+		0D7CF1B9BE8BD47F11691043 /* OSETDemoSettingItem.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = OSETDemoSettingItem.m; sourceTree = "<group>"; };
+		0E35E1902BE59F055319879D /* DemoNativeViewCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = DemoNativeViewCell.h; sourceTree = "<group>"; };
+		0E794B452EEAE9EFD837A8F4 /* libsqlite3.tbd */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsqlite3.tbd; path = usr/lib/libsqlite3.tbd; sourceTree = SDKROOT; };
+		12AB8516DA0047691FFEDFF4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		1D6D75137AB80536FFE196D2 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		1F87B2A4CE10EA11D4D7B24C /* Network.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Network.framework; path = System/Library/Frameworks/Network.framework; sourceTree = SDKROOT; };
+		20455E5E7000659A555A4F9F /* CoreTelephony.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreTelephony.framework; path = System/Library/Frameworks/CoreTelephony.framework; sourceTree = SDKROOT; };
+		26C3DA8116DC4E4E59B32F28 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		27217F808A26058EB03CD27D /* SystemConfiguration.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SystemConfiguration.framework; path = System/Library/Frameworks/SystemConfiguration.framework; sourceTree = SDKROOT; };
+		2755D8E16F2AB96EE86CCBD9 /* AdSupport.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AdSupport.framework; path = System/Library/Frameworks/AdSupport.framework; sourceTree = SDKROOT; };
+		2766F4DBBC4EDFCE881A2D10 /* OSETDemoRemoteImageView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = OSETDemoRemoteImageView.m; sourceTree = "<group>"; };
+		28A6A3E5F42BED1E4B74F737 /* SplashViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = SplashViewController.m; sourceTree = "<group>"; };
+		2A727967CA39D80FD58ED391 /* ImageIO.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ImageIO.framework; path = System/Library/Frameworks/ImageIO.framework; sourceTree = SDKROOT; };
+		363674E501EEC87051090142 /* CFNetwork.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CFNetwork.framework; path = System/Library/Frameworks/CFNetwork.framework; sourceTree = SDKROOT; };
+		40012865EF11915282475942 /* OSETDemoConfig.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = OSETDemoConfig.h; sourceTree = "<group>"; };
+		419FCFE2E9CA7323C2F66313 /* OSETDemoTheme.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = OSETDemoTheme.h; sourceTree = "<group>"; };
+		4533C669121FF35CF72048D7 /* NativeDataViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = NativeDataViewController.h; sourceTree = "<group>"; };
+		45B37B90BE08B4281B52387F /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = System/Library/Frameworks/CoreLocation.framework; sourceTree = SDKROOT; };
+		4751770A8018FE080907B35A /* OSETDemoSettingsViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = OSETDemoSettingsViewController.h; sourceTree = "<group>"; };
+		477542DC2F89D7D121509E50 /* ViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		4B641FF2E85DF24C749994B8 /* BannerViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = BannerViewController.h; sourceTree = "<group>"; };
+		4CB8F07B8953174B0C092C3B /* SwiftViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SwiftViewController.swift; sourceTree = "<group>"; };
+		4D705C46CBE1052D99D8C8BB /* OSETSplashBottomView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = OSETSplashBottomView.m; sourceTree = "<group>"; };
+		4FC92A637AF6DB5985FB617B /* OSETDemoConfig.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = OSETDemoConfig.m; sourceTree = "<group>"; };
+		52221826F785FEE2CE3AA548 /* OSETDemoEventLogView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = OSETDemoEventLogView.h; sourceTree = "<group>"; };
+		54F23284E4838DF26B4F9500 /* OSETDemoFeedAdCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = OSETDemoFeedAdCell.h; sourceTree = "<group>"; };
+		583843C7918BAAB23F5B4EFA /* InterstitialViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = InterstitialViewController.m; sourceTree = "<group>"; };
+		599F4B2735A3F5E575444D47 /* OSETDemoFeedViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = OSETDemoFeedViewController.m; sourceTree = "<group>"; };
+		61F2386561EFE52BD7204F62 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		633309C27387B08699EF5528 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		639BC26E566FC235951FBCC5 /* OSETDemoTabBarController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = OSETDemoTabBarController.h; sourceTree = "<group>"; };
+		6C4094CDBE9AE63566CF0EEA /* OSETDemoSettingsViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = OSETDemoSettingsViewController.m; sourceTree = "<group>"; };
+		6F55EF7FA9B6E7A2DDEC4138 /* NativeViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = NativeViewController.h; sourceTree = "<group>"; };
+		70385D38F7F2DAA05AE720F2 /* Base */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		7FDAB4BBAFB1ADC5A5D42C3C /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		8AC9801ED623C3CED24A65AC /* Base */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		90771A9E01E7C38D3362E8C7 /* CoreFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreFoundation.framework; path = System/Library/Frameworks/CoreFoundation.framework; sourceTree = SDKROOT; };
+		9C29E780E977FE6E4869F26A /* OSETDemoEventLogView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = OSETDemoEventLogView.m; sourceTree = "<group>"; };
+		9D3609A3039C18523F39814E /* AdsetSPMDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AdsetSPMDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9E3E682CFE4E789BB415A79A /* CoreDemo-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "CoreDemo-Info.plist"; sourceTree = "<group>"; };
+		9F29661A78945370B45C9C59 /* OSETDemoFeedCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = OSETDemoFeedCell.h; sourceTree = "<group>"; };
+		A195AFB4AF6CCE021456E2B7 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
+		ACA32D078ED3EC04C5ED2D92 /* NativeDataViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = NativeDataViewController.m; sourceTree = "<group>"; };
+		AE7C0A32CC2C5AD47217AB55 /* DemoNativeViewCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = DemoNativeViewCell.m; sourceTree = "<group>"; };
+		B04CC1D88A7873CCA1FFF7CF /* BaseViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = BaseViewController.m; sourceTree = "<group>"; };
+		B0DBC1BB3A08920CD7FDA4E2 /* OSETDemoRemoteImageView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = OSETDemoRemoteImageView.h; sourceTree = "<group>"; };
+		B17C0DC2CBAA1A084A407542 /* BannerViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = BannerViewController.m; sourceTree = "<group>"; };
+		B33AFAB004C82BA6FC101210 /* OSETDemoTheme.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = OSETDemoTheme.m; sourceTree = "<group>"; };
+		B76C5B8B6B43CA6725EBACF0 /* CoreMotion.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMotion.framework; path = System/Library/Frameworks/CoreMotion.framework; sourceTree = SDKROOT; };
+		B9AB018731FE3D561A779CB1 /* OSETDemoSlotPresets.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = OSETDemoSlotPresets.m; sourceTree = "<group>"; };
+		C116B55FFE5D350E0C1658C7 /* OSETSDKDemo-Bridging-Header.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "OSETSDKDemo-Bridging-Header.h"; sourceTree = "<group>"; };
+		C220A916599E5552E9438DC1 /* AppDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		CDBFB22DE46B07496577E3FF /* NativeViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = NativeViewController.m; sourceTree = "<group>"; };
+		CDCC69CBE7144B6639CB0411 /* libz.tbd */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libz.tbd; path = usr/lib/libz.tbd; sourceTree = SDKROOT; };
+		D0B202E9D545D3397DBEEBFE /* BaseViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = BaseViewController.h; sourceTree = "<group>"; };
+		D484E5DF235795458DD6B622 /* AppDelegate.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		D50CE387A5B1D866BCA33ECF /* SplashViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = SplashViewController.h; sourceTree = "<group>"; };
+		D552C00F3F1B73EFDFE73DFE /* OSETDemoFeedCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = OSETDemoFeedCell.m; sourceTree = "<group>"; };
+		DA9558480AC7F89691E228C1 /* OSETDemoFeedAdCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = OSETDemoFeedAdCell.m; sourceTree = "<group>"; };
+		DAD92987962F3244917149F7 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		DE9E1ACDE595F749F3A3B5DD /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		E07E715FC26CF281ED7F9CBE /* InterstitialViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = InterstitialViewController.h; sourceTree = "<group>"; };
+		E6696AA1AA3C917CFA9A0FBC /* OSETSplashBottomView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = OSETSplashBottomView.h; sourceTree = "<group>"; };
+		E698F0CF1FB81F505E06D238 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E85E6B678B849FC88B5C563B /* OSETDemoFeedViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = OSETDemoFeedViewController.h; sourceTree = "<group>"; };
+		E9E44BEA8A6AA46F4E516C96 /* OSETDemoTabBarController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = OSETDemoTabBarController.m; sourceTree = "<group>"; };
+		F094B31209FB238669EC87F0 /* AppTrackingTransparency.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppTrackingTransparency.framework; path = System/Library/Frameworks/AppTrackingTransparency.framework; sourceTree = SDKROOT; };
+		F5320B8620B9D111825A6A7D /* RewardVideoViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = RewardVideoViewController.h; sourceTree = "<group>"; };
+		F7455BACA4502E4CD8A594DD /* main.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		FD23B5A3A4C80267F2A66DA0 /* OSETDemoSlotPresets.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = OSETDemoSlotPresets.h; sourceTree = "<group>"; };
+		FED70465EFA08430EDCDA384 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		FFEAE091A4B396B65B00C6B2 /* ViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		749BCBD337D1279CF51B6EAB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B912C62F6D348046337776EE /* Adset in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		02DC124987DA60A07CD10F88 /* Demo */ = {
+			isa = PBXGroup;
+			children = (
+				4B641FF2E85DF24C749994B8 /* BannerViewController.h */,
+				B17C0DC2CBAA1A084A407542 /* BannerViewController.m */,
+				D0B202E9D545D3397DBEEBFE /* BaseViewController.h */,
+				B04CC1D88A7873CCA1FFF7CF /* BaseViewController.m */,
+				1B6151C287B52A96D514607E /* Common */,
+				0E35E1902BE59F055319879D /* DemoNativeViewCell.h */,
+				AE7C0A32CC2C5AD47217AB55 /* DemoNativeViewCell.m */,
+				E07E715FC26CF281ED7F9CBE /* InterstitialViewController.h */,
+				583843C7918BAAB23F5B4EFA /* InterstitialViewController.m */,
+				4533C669121FF35CF72048D7 /* NativeDataViewController.h */,
+				ACA32D078ED3EC04C5ED2D92 /* NativeDataViewController.m */,
+				6F55EF7FA9B6E7A2DDEC4138 /* NativeViewController.h */,
+				CDBFB22DE46B07496577E3FF /* NativeViewController.m */,
+				E6696AA1AA3C917CFA9A0FBC /* OSETSplashBottomView.h */,
+				4D705C46CBE1052D99D8C8BB /* OSETSplashBottomView.m */,
+				F5320B8620B9D111825A6A7D /* RewardVideoViewController.h */,
+				0A7B99873CBABFBD3B7D067C /* RewardVideoViewController.m */,
+				C25C4D3A9F7566B48CA986EA /* Settings */,
+				D50CE387A5B1D866BCA33ECF /* SplashViewController.h */,
+				28A6A3E5F42BED1E4B74F737 /* SplashViewController.m */,
+				4CB8F07B8953174B0C092C3B /* SwiftViewController.swift */,
+			);
+			path = Demo;
+			sourceTree = "<group>";
+		};
+		1B6151C287B52A96D514607E /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				40012865EF11915282475942 /* OSETDemoConfig.h */,
+				4FC92A637AF6DB5985FB617B /* OSETDemoConfig.m */,
+				52221826F785FEE2CE3AA548 /* OSETDemoEventLogView.h */,
+				9C29E780E977FE6E4869F26A /* OSETDemoEventLogView.m */,
+				54F23284E4838DF26B4F9500 /* OSETDemoFeedAdCell.h */,
+				DA9558480AC7F89691E228C1 /* OSETDemoFeedAdCell.m */,
+				9F29661A78945370B45C9C59 /* OSETDemoFeedCell.h */,
+				D552C00F3F1B73EFDFE73DFE /* OSETDemoFeedCell.m */,
+				E85E6B678B849FC88B5C563B /* OSETDemoFeedViewController.h */,
+				599F4B2735A3F5E575444D47 /* OSETDemoFeedViewController.m */,
+				B0DBC1BB3A08920CD7FDA4E2 /* OSETDemoRemoteImageView.h */,
+				2766F4DBBC4EDFCE881A2D10 /* OSETDemoRemoteImageView.m */,
+				FD23B5A3A4C80267F2A66DA0 /* OSETDemoSlotPresets.h */,
+				B9AB018731FE3D561A779CB1 /* OSETDemoSlotPresets.m */,
+				639BC26E566FC235951FBCC5 /* OSETDemoTabBarController.h */,
+				E9E44BEA8A6AA46F4E516C96 /* OSETDemoTabBarController.m */,
+				419FCFE2E9CA7323C2F66313 /* OSETDemoTheme.h */,
+				B33AFAB004C82BA6FC101210 /* OSETDemoTheme.m */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		63D92AD0D4FD383C60E9C5A6 /* Local SDK */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "Local SDK";
+			path = Frameworks;
+			sourceTree = "<group>";
+		};
+		C25C4D3A9F7566B48CA986EA /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				0989F89A8A5E74CC6F6BD6C3 /* OSETDemoSettingItem.h */,
+				0D7CF1B9BE8BD47F11691043 /* OSETDemoSettingItem.m */,
+				4751770A8018FE080907B35A /* OSETDemoSettingsViewController.h */,
+				6C4094CDBE9AE63566CF0EEA /* OSETDemoSettingsViewController.m */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		D1452CCCCF610E1FC2BDE170 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9D3609A3039C18523F39814E /* AdsetSPMDemo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D259AFBD5D6304802F2074B1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				12AB8516DA0047691FFEDFF4 /* Foundation.framework */,
+				26C3DA8116DC4E4E59B32F28 /* UIKit.framework */,
+				A195AFB4AF6CCE021456E2B7 /* WebKit.framework */,
+				1D6D75137AB80536FFE196D2 /* AVFoundation.framework */,
+				B76C5B8B6B43CA6725EBACF0 /* CoreMotion.framework */,
+				45B37B90BE08B4281B52387F /* CoreLocation.framework */,
+				20455E5E7000659A555A4F9F /* CoreTelephony.framework */,
+				DAD92987962F3244917149F7 /* CoreGraphics.framework */,
+				90771A9E01E7C38D3362E8C7 /* CoreFoundation.framework */,
+				633309C27387B08699EF5528 /* QuartzCore.framework */,
+				2A727967CA39D80FD58ED391 /* ImageIO.framework */,
+				27217F808A26058EB03CD27D /* SystemConfiguration.framework */,
+				2755D8E16F2AB96EE86CCBD9 /* AdSupport.framework */,
+				DE9E1ACDE595F749F3A3B5DD /* Security.framework */,
+				1F87B2A4CE10EA11D4D7B24C /* Network.framework */,
+				363674E501EEC87051090142 /* CFNetwork.framework */,
+				F094B31209FB238669EC87F0 /* AppTrackingTransparency.framework */,
+				0E794B452EEAE9EFD837A8F4 /* libsqlite3.tbd */,
+				CDCC69CBE7144B6639CB0411 /* libz.tbd */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		DC09A26C2C66AB9EE5B5174C = {
+			isa = PBXGroup;
+			children = (
+				D1452CCCCF610E1FC2BDE170 /* Products */,
+				D259AFBD5D6304802F2074B1 /* Frameworks */,
+				E04D7AE2B204C1ECCDB6F0EA /* Shared */,
+				63D92AD0D4FD383C60E9C5A6 /* Local SDK */,
+			);
+			sourceTree = "<group>";
+		};
+		E04D7AE2B204C1ECCDB6F0EA /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				C220A916599E5552E9438DC1 /* AppDelegate.h */,
+				D484E5DF235795458DD6B622 /* AppDelegate.m */,
+				7FDAB4BBAFB1ADC5A5D42C3C /* SceneDelegate.h */,
+				FED70465EFA08430EDCDA384 /* SceneDelegate.m */,
+				61F2386561EFE52BD7204F62 /* Assets.xcassets */,
+				122FD361562653CDFA7CD3CF /* LaunchScreen.storyboard */,
+				473A80CDA92253731789CAF4 /* Main.storyboard */,
+				9E3E682CFE4E789BB415A79A /* CoreDemo-Info.plist */,
+				02DC124987DA60A07CD10F88 /* Demo */,
+				E698F0CF1FB81F505E06D238 /* Info.plist */,
+				C116B55FFE5D350E0C1658C7 /* OSETSDKDemo-Bridging-Header.h */,
+				FFEAE091A4B396B65B00C6B2 /* ViewController.h */,
+				477542DC2F89D7D121509E50 /* ViewController.m */,
+				F7455BACA4502E4CD8A594DD /* main.m */,
+			);
+			name = Shared;
+			path = ../Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FE22FEA54EC1AD4C794E4EB6 /* AdsetSPMDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B4FE8F96D354114A604BBBCC /* Build configuration list for PBXNativeTarget "AdsetSPMDemo" */;
+			buildPhases = (
+				24DE3678EA4E940A68A2BBD6 /* Sources */,
+				749BCBD337D1279CF51B6EAB /* Frameworks */,
+				C8D5945484F879C469EFDF21 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AdsetSPMDemo;
+			packageProductDependencies = (
+				A61A1AC6205D2002E6D027C1 /* Adset */,
+			);
+			productName = AdsetFrameworkDemo;
+			productReference = 9D3609A3039C18523F39814E /* AdsetSPMDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DECD649B472B9DE6A1565660 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					FE22FEA54EC1AD4C794E4EB6 = {
+						CreatedOnToolsVersion = 26.5;
+						ProvisioningStyle = Automatic;
+						SystemCapabilities = {
+							com.apple.InAppPurchase = {
+								enabled = 0;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = 46873B49C19350F965133E2E /* Build configuration list for PBXProject "AdsetSPMDemo" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DC09A26C2C66AB9EE5B5174C;
+			packageReferences = (
+				3E8F7B3413CE2B79D2FA68B2 /* XCRemoteSwiftPackageReference "Adset" */,
+			);
+			productRefGroup = D1452CCCCF610E1FC2BDE170 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FE22FEA54EC1AD4C794E4EB6 /* AdsetSPMDemo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C8D5945484F879C469EFDF21 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				894D1ABA8A490879F4A5A31F /* Assets.xcassets in Resources */,
+				9E6DDD7789A91D697698D78D /* LaunchScreen.storyboard in Resources */,
+				6E60DBCD4FC8A93F60AB4A37 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		24DE3678EA4E940A68A2BBD6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				52B5544C47A3320630EBF46E /* AppDelegate.m in Sources */,
+				3EDAA64F2D9B92DE535BE627 /* SceneDelegate.m in Sources */,
+				CC92D53BBF3637FCF9FB533D /* BannerViewController.m in Sources */,
+				F9240D9DE36C5970F201C271 /* BaseViewController.m in Sources */,
+				31691F5D9DBD17A4DFF1808D /* OSETDemoConfig.m in Sources */,
+				BB4D87F8802588D4619F5ECB /* OSETDemoEventLogView.m in Sources */,
+				315BB68D836E3850222957CA /* OSETDemoFeedAdCell.m in Sources */,
+				96D557C770628A65DA9EDF82 /* OSETDemoFeedCell.m in Sources */,
+				518374E4900675B46A657ABE /* OSETDemoFeedViewController.m in Sources */,
+				EA36EB395BC2AC54D76EBEA0 /* OSETDemoRemoteImageView.m in Sources */,
+				DE0D9F6E36BF56E72576037F /* OSETDemoSlotPresets.m in Sources */,
+				B2BE44148739D4F55E3EB98F /* OSETDemoTabBarController.m in Sources */,
+				0456CF782D87096C19215454 /* OSETDemoTheme.m in Sources */,
+				371D5E7A911E8AEE4C32956F /* DemoNativeViewCell.m in Sources */,
+				83B2380162BE0EDB82FDD147 /* InterstitialViewController.m in Sources */,
+				7964B045BCF1A0804AF0C171 /* NativeDataViewController.m in Sources */,
+				646D65C3E0D817E17D5AFFC1 /* NativeViewController.m in Sources */,
+				8C205F9B7C6D8F9DF4960F77 /* OSETSplashBottomView.m in Sources */,
+				3C351CE46696D3D938677D5B /* RewardVideoViewController.m in Sources */,
+				F33011EC7A09725D88DFB18C /* OSETDemoSettingItem.m in Sources */,
+				57F79CD8790769C5E94FB3F2 /* OSETDemoSettingsViewController.m in Sources */,
+				525766CF6AB394E3C75A0CB3 /* SplashViewController.m in Sources */,
+				B5E72FCB096350438AB0A334 /* SwiftViewController.swift in Sources */,
+				0DE5D4D084A80FCD069346FB /* ViewController.m in Sources */,
+				A1EFDF4C28DFC9C47C1D4C59 /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		122FD361562653CDFA7CD3CF /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				70385D38F7F2DAA05AE720F2 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		473A80CDA92253731789CAF4 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				8AC9801ED623C3CED24A65AC /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		166D814C3301996C0131914B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"OSET_DEMO_CORE_ONLY=1",
+					"DEBUG=1",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/../Shared/**",
+				);
+				INFOPLIST_FILE = "../Shared/CoreDemo-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "OSET SPM Demo";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "用于获取当前位置以推荐附近的广告内容";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "用于向您提供更相关的广告内容。";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = zwj.adset.new;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "../Shared/OSETSDKDemo-Bridging-Header.h";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7380F7EE8FD51589EB497737 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8C011AEE943AF8C446F5DF0E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		BD7DF1D001FEC5C5DB08FB90 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"OSET_DEMO_CORE_ONLY=1",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/../Shared/**",
+				);
+				INFOPLIST_FILE = "../Shared/CoreDemo-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "OSET SPM Demo";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "用于获取当前位置以推荐附近的广告内容";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "用于向您提供更相关的广告内容。";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = zwj.adset.new;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "../Shared/OSETSDKDemo-Bridging-Header.h";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		46873B49C19350F965133E2E /* Build configuration list for PBXProject "AdsetSPMDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7380F7EE8FD51589EB497737 /* Debug */,
+				8C011AEE943AF8C446F5DF0E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B4FE8F96D354114A604BBBCC /* Build configuration list for PBXNativeTarget "AdsetSPMDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BD7DF1D001FEC5C5DB08FB90 /* Release */,
+				166D814C3301996C0131914B /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3E8F7B3413CE2B79D2FA68B2 /* XCRemoteSwiftPackageReference "Adset" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/OSETSDK/Adset.git";
+			requirement = {
+				kind = exactVersion;
+				version = 8.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A61A1AC6205D2002E6D027C1 /* Adset */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3E8F7B3413CE2B79D2FA68B2 /* XCRemoteSwiftPackageReference "Adset" */;
+			productName = Adset;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = DECD649B472B9DE6A1565660 /* Project object */;
+}

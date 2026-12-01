@@ -1,0 +1,17 @@
+{
+  "package_version": "8.0.0",
+  "git_tag": "8.0.0",
+  "minimum_ios": "13.0",
+  "module": "Adset",
+  "binary_target": "SPM/Artifacts/Adset.xcframework",
+  "resource_target": "AdsetResources",
+  "objc_linker_flag": "-ObjC",
+  "repository_url": "https://github.com/OSETSDK/Adset.git",
+  "repository_web_url": "https://github.com/OSETSDK/Adset",
+  "distribution_channel": "production",
+  "expected_sdk_version": "8.0.0.0",
+  "expected_sdk_version_num": "8000",
+  "published": false,
+  "artifacts_updated": true,
+  "status": "production artifacts synchronized; SPM tag pending"
+}

@@ -1,0 +1,10 @@
+framework module Adset {
+  umbrella header "OSETSDK.h"
+  export *
+  module * { export * }
+}
+
+module Adset.Swift {
+  header "Adset-Swift.h"
+  requires objc
+}
