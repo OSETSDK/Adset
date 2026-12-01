@@ -6,7 +6,7 @@ project 'AdsetPodDemo.xcodeproj'
 use_frameworks! :linkage => :static
 
 target 'AdsetPodDemo' do
-  pod 'Adset', '8.0.0.0', :source => 'https://github.com/OSETSDK/Adset.git'
+  pod 'Adset', '>= 8.0.0.0', :source => 'https://github.com/OSETSDK/Adset.git'
 end
 
 post_install do |installer|

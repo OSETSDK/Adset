@@ -109,7 +109,11 @@ static NSString *const kOSETDemoSettingCellId = @"OSETDemoSettingCell";
     [OSETDemoSettingSection sectionWithTitle:@"SDK 配置"
                                        items:accountOptions.count ? @[accountItem, appIdItem] : @[appIdItem]
                                       footer:^NSString * {
-        NSMutableString *footer = [NSMutableString stringWithString:@"首次启动请填写媒体 AppID 和各格式的广告位。修改已初始化的 AppID 后需重启。切换媒体账户会清空原有广告位。"];
+        NSString *firstLaunch = accountOptions.count
+            ? @"首次启动使用示例媒体账户和广告位，可按需修改。"
+            : @"首次启动请填写媒体 AppID 和各格式的广告位。";
+        NSMutableString *footer = [NSMutableString stringWithString:firstLaunch];
+        [footer appendString:@"修改已初始化的 AppID 后需重启。切换媒体账户会清空原有广告位。"];
         OSETDemoConfig *current = [OSETDemoConfig sharedConfig];
         if (current.needsRelaunchToApplyAppId) {
             OSETDemoMediaAccount *running = current.runningAccount;

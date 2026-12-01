@@ -5,9 +5,9 @@
 ## Demo 工程
 
 - [AdsetFrameworkDemo](AdsetFrameworkDemo/AdsetFrameworkDemo.xcodeproj)：手动接入配套的正式 `Adset.xcframework` 与 `OSETSDK.bundle`。
-- [AdsetPodDemo](AdsetPodDemo/Podfile)：从正式 Specs 仓库 `https://github.com/OSETSDK/Adset.git` 接入 `Adset 8.0.0.0`，安装后打开 `AdsetPodDemo.xcworkspace`。
-- [AdsetSPMDemo](AdsetSPMDemo/AdsetSPMDemo.xcodeproj)：从同一正式仓库接入 SPM 产品 **Adset**，固定包版本 `8.0.0`，对应 SDK `8.0.0.0`。
-- 三个工程共用 `Shared/`。真机运行前选择签名团队，并按后台配置填写媒体 ID 和广告位。
+- [AdsetPodDemo](AdsetPodDemo/Podfile)：从正式 Specs 仓库 `https://github.com/OSETSDK/Adset.git` 接入 `Adset >= 8.0.0.0`，安装后打开 `AdsetPodDemo.xcworkspace`。
+- [AdsetSPMDemo](AdsetSPMDemo/AdsetSPMDemo.xcodeproj)：从同一正式仓库接入 SPM 产品 **Adset**，最低包版本 `8.0.0`，可更新至 `9.0.0` 之前，对应最低 SDK `8.0.0.0`。
+- 三个 Demo 共用 `Shared/` 中预置的示例媒体 ID 和广告位，可在设置页和对应广告页更换。真机运行前选择签名团队。
 
 FrameworkDemo 和 CocoaPods 使用同一份正式产物。SPM 接入随独立版本标签开放。
 
@@ -22,7 +22,7 @@ source 'https://github.com/OSETSDK/Adset.git'
 
 platform :ios, '15.0'
 target 'YourApp' do
-  pod 'Adset', '8.0.0.0',
+  pod 'Adset', '>= 8.0.0.0',
       :source => 'https://github.com/OSETSDK/Adset.git'
 end
 ```
@@ -42,7 +42,7 @@ Objective-C 使用 `#import <Adset/OSETSDK.h>`。Swift 使用 `import Adset`。
 正式仓库地址为 `https://github.com/OSETSDK/Adset.git`。SPM 使用三段语义版本：包标签 **`8.0.0`** 对应 SDK／Pod **`8.0.0.0`**；SDK 版本通过 `[OSETManager version]` 查询。SPM 标签发布后按以下步骤接入。
 
 1. 在 Xcode 选择 **File → Add Package Dependencies**，填写正式仓库地址。
-2. 选择 **Exact Version**：`8.0.0`，将产品 **Adset** 添加到 App target。
+2. 选择 **Up to Next Major Version**，最低版本填 `8.0.0`，将产品 **Adset** 添加到 App target。
 3. 在 App target 的 **Other Linker Flags** 保留 `$(inherited)` 并添加 `-ObjC`。
 4. Objective-C 使用 `#import <Adset/OSETSDK.h>`；Swift 使用 `import Adset`，共享设置调用 `OSETSettings.shared()`。
 
@@ -51,7 +51,7 @@ Package 自动携带 `Adset.xcframework`、`OSETSDK.bundle`、`PrivacyInfo.xcpri
 Swift Package 清单也可这样声明：
 
 ```swift
-.package(url: "https://github.com/OSETSDK/Adset.git", .exact("8.0.0"))
+.package(url: "https://github.com/OSETSDK/Adset.git", from: "8.0.0")
 ```
 
 对应 target 添加 `.product(name: "Adset", package: "Adset")`；上述声明兼容 `swift-tools-version:5.3`。
@@ -452,13 +452,13 @@ self.nativeAd.delegate = self;
 在原Podfile保留Adset的Specs源，补充 `source 'https://cdn.cocoapods.org/'`。以ToBid正式版为例，在App target中添加：
 
 ```ruby
-pod 'Adset', '8.0.0.0', :source => 'https://github.com/OSETSDK/Adset.git'
+pod 'Adset', '>= 8.0.0.0', :source => 'https://github.com/OSETSDK/Adset.git'
 pod 'AdsetToBidAdapter',
     :git => 'https://github.com/OSETSDK/AdsetToBidAdapter.git',
     :tag => '<适配器版本号>'
 ```
 
-SDK 使用正式版 `8.0.0.0`，适配器版本号填写已发布版本；其他平台将适配器Pod名称及仓库地址替换为表中对应项，聚合SDK由适配器的依赖声明引入。TopOn／Taku、GroMore Beta／正式版、ToBid正式版／RC／Beta各组内含同名类，不要在同一target混装。
+SDK 最低使用正式版 `8.0.0.0`，适配器版本号填写已发布版本；其他平台将适配器Pod名称及仓库地址替换为表中对应项，聚合SDK由适配器的依赖声明引入。TopOn／Taku、GroMore Beta／正式版、ToBid正式版／RC／Beta各组内含同名类，不要在同一target混装。
 
 TopOn使用 `TPNiOS 6.6.11` 时，另按其初始化要求添加：
 
