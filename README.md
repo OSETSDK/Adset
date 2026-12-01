@@ -76,6 +76,8 @@ Swift Package 清单也可这样声明：
 
 只需媒体ID，无需媒体密钥；第三方渠道密钥按渠道要求配置。
 
+`success == YES` 表示本地服务已就绪，可发起广告加载；网络配置在后台异步刷新，广告是否可用以加载回调为准。初始化后沿用首次媒体ID，切换账号需重启App。
+
 ```objectivec
 #import <Adset/OSETSDK.h>
 
@@ -85,11 +87,11 @@ Swift Package 清单也可这样声明：
         NSLog(@"OSET 初始化失败: %@", error);
         return;
     }
-    // 初始化成功后，进入宿主广告加载流程。
+    // 本地服务就绪后发起广告加载，以加载回调为准。
 }];
 ```
 
-也可调用 `[OSETManager configure:@"媒体ID"]`，该方法无完成回调；通过 `[OSETManager checkConfigure]` 查询是否就绪。`[OSETManager version]` 返回SDK版本。
+也可调用 `[OSETManager configure:@"媒体ID"]`，该方法无完成回调；通过 `[OSETManager checkConfigure]` 查询本地服务是否就绪。`[OSETManager version]` 返回SDK版本。
 
 ### 2.2 共享设置
 
@@ -509,7 +511,7 @@ App ID填写奇点后台分配的应用ID，广告位ID填写对应格式的奇�
 
 ## 5. 联调与排障
 
-- 确认宿主的媒体 ID、Bundle ID 和各广告位类型与后台配置匹配。联调账号及广告位由交付方提供。
+- 确认媒体ID、Bundle ID和广告位类型与后台匹配。正式、测试环境使用各自配套的媒体ID和广告位，不能混用；联调配置由交付方提供。
 - 区分初始化、广告加载、渲染、播放和缓存错误。排障时记录 SDK 版本、广告位、请求时间、`NSError.domain`、`code`、`localizedDescription` 及可用的底层错误。
 
 ### 5.1 常见错误码
