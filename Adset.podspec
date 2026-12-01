@@ -18,5 +18,8 @@ Pod::Spec.new do |s|
                  'Security', 'StoreKit', 'Network', 'CFNetwork'
   s.weak_frameworks = 'AppTrackingTransparency'
   s.libraries = 'sqlite3', 'z'
-  s.user_target_xcconfig = { 'OTHER_LDFLAGS' => '$(inherited) -ObjC' }
+  s.user_target_xcconfig = {
+    'OTHER_LDFLAGS' => '$(inherited) -ObjC',
+    'LIBRARY_SEARCH_PATHS' => '$(inherited) $(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME) $(SDKROOT)/usr/lib/swift'
+  }
 end
