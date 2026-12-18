@@ -1,7 +1,18 @@
 source 'https://github.com/OSETSDK/AdsetSpecs.git'
-platform :ios, '15.0'
+platform :ios, '17.0'
 use_frameworks! :linkage => :static
 
 target 'adsetDemo' do
   pod 'Adset', '>= 8.0.0.0'
+end
+
+# Xcode 27 要求构建目标为 iOS 15 及以上。让示例的二进制集成目标继承工程版本。
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    next unless target.name == 'Adset' && target.isa == 'PBXAggregateTarget'
+
+    target.build_configurations.each do |config|
+      config.build_settings.delete('IPHONEOS_DEPLOYMENT_TARGET')
+    end
+  end
 end

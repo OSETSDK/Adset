@@ -1,6 +1,6 @@
 # Adset iOS 接入示例
 
-一个 Objective-C 应用，使用 CocoaPods 接入 Adset。示例应用的部署目标为 iOS 17.6。
+一个 Objective-C 应用，使用 CocoaPods 接入 Adset。示例应用「奇点广告」的默认 Bundle ID 为 `adset.demo`，最低支持 iOS 17.0。Adset SDK 最低支持 iOS 13.0。
 
 ## 运行
 
@@ -18,7 +18,7 @@ open adsetDemo.xcworkspace
 
 [Podfile](adsetDemo/Podfile) 只引入主 SDK `Adset`。示例页面通过 `#import <OSETSDK/OSETSDK.h>` 使用 SDK。
 
-如 Xcode 27 提示 Adset 的部署版本 13.0 低于工具链下限，在 Xcode 的 `Pods` 工程中选择 `Adset` 目标，将 `iOS Deployment Target` 设为 `15.0`。重新安装依赖后若再次出现提示，请重新设置。
+为兼容 Xcode 27，示例的 Podfile 让 CocoaPods 生成的 Adset 集成目标继承示例工程的部署版本。SDK 二进制仍支持 iOS 13.0。
 
 ## 从哪里读代码
 
