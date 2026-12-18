@@ -1,0 +1,7 @@
+source 'https://github.com/OSETSDK/AdsetSpecs.git'
+platform :ios, '15.0'
+use_frameworks! :linkage => :static
+
+target 'adsetDemo' do
+  pod 'Adset', '>= 8.0.0.0'
+end

@@ -1,0 +1,438 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		397F312BE3824A485B714728 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2885CD4511E17BA923805022 /* Foundation.framework */; };
+		4C35AF4B1B04E09D0F0BB581 /* SplashViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 183998622FA7F5BE1AD4B274 /* SplashViewController.m */; };
+		5EDA75D011831C4F3649F978 /* HomeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 128EE4CA06FCE4DAB90AA865 /* HomeViewController.m */; };
+		7B4527B77327D40DD7F8904F /* InterstitialViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 7E9AFEB605D4AF8A5CF5DC52 /* InterstitialViewController.m */; };
+		7C70BFDB143B21EE4D99B390 /* BannerViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DADF44F959A8367BF4F4A563 /* BannerViewController.m */; };
+		A72E4F28B75BF72A9257EE3E /* NativeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 13DD940889DDF7700FFF0F39 /* NativeViewController.m */; };
+		B19FF2C062385F65385E2183 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 91C2DD6DACE92FDAAE2BACE0 /* main.m */; };
+		B1B10D7CD32610464E094F63 /* RewardViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = F3BE247CBE4E37E7EFCA7E7F /* RewardViewController.m */; };
+		B67666BA15F42570863B03F2 /* Pods_adsetDemo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 44AE8E5666C31BA77E2601FE /* Pods_adsetDemo.framework */; };
+		BC457B120CD13E508B6C2F24 /* TemplateViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = CA26B83B856E9C33A5866F93 /* TemplateViewController.m */; };
+		D229656BC477C6F1DC1E2EA3 /* AdExampleViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 79BF7D5EADC20FE6A72D4FCC /* AdExampleViewController.m */; };
+		EC0FFA61F915575FED70FCB0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FCDA4440C2694FE85AEF4B53 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		128EE4CA06FCE4DAB90AA865 /* HomeViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = HomeViewController.m; sourceTree = "<group>"; };
+		13DD940889DDF7700FFF0F39 /* NativeViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = NativeViewController.m; sourceTree = "<group>"; };
+		183998622FA7F5BE1AD4B274 /* SplashViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = SplashViewController.m; sourceTree = "<group>"; };
+		2885CD4511E17BA923805022 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		44AE8E5666C31BA77E2601FE /* Pods_adsetDemo.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_adsetDemo.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		473724CDDE96526BA531794E /* Pods-adsetDemo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-adsetDemo.release.xcconfig"; path = "Target Support Files/Pods-adsetDemo/Pods-adsetDemo.release.xcconfig"; sourceTree = "<group>"; };
+		4B10D73004232F8A4F04E66A /* Pods-adsetDemo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-adsetDemo.debug.xcconfig"; path = "Target Support Files/Pods-adsetDemo/Pods-adsetDemo.debug.xcconfig"; sourceTree = "<group>"; };
+		6207500348529269E54F4DF0 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		79BF7D5EADC20FE6A72D4FCC /* AdExampleViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = AdExampleViewController.m; sourceTree = "<group>"; };
+		7E9AFEB605D4AF8A5CF5DC52 /* InterstitialViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = InterstitialViewController.m; sourceTree = "<group>"; };
+		91C2DD6DACE92FDAAE2BACE0 /* main.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		9E3BD891AC9652EF1F4D64A5 /* Podfile */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = Podfile; sourceTree = "<group>"; };
+		B380B690FF2B8F8730AA30FA /* adsetDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = adsetDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA26B83B856E9C33A5866F93 /* TemplateViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = TemplateViewController.m; sourceTree = "<group>"; };
+		D077126F30047B48F6770A0A /* AdExampleViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = AdExampleViewController.h; sourceTree = "<group>"; };
+		DADF44F959A8367BF4F4A563 /* BannerViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = BannerViewController.m; sourceTree = "<group>"; };
+		EBE38AA70E9B152501522731 /* HomeViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = HomeViewController.h; sourceTree = "<group>"; };
+		F3BE247CBE4E37E7EFCA7E7F /* RewardViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = RewardViewController.m; sourceTree = "<group>"; };
+		FCDA4440C2694FE85AEF4B53 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6E75D0B6FAD82A85B96DF545 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				397F312BE3824A485B714728 /* Foundation.framework in Frameworks */,
+				B67666BA15F42570863B03F2 /* Pods_adsetDemo.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0E47FABFE3E744CFF5FDC262 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				2885CD4511E17BA923805022 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		1CE87DAC141F77009CE786A0 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				473724CDDE96526BA531794E /* Pods-adsetDemo.release.xcconfig */,
+				4B10D73004232F8A4F04E66A /* Pods-adsetDemo.debug.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		237EC9E827E6179C697F8F41 /* adsetDemo */ = {
+			isa = PBXGroup;
+			children = (
+				D077126F30047B48F6770A0A /* AdExampleViewController.h */,
+				79BF7D5EADC20FE6A72D4FCC /* AdExampleViewController.m */,
+				DADF44F959A8367BF4F4A563 /* BannerViewController.m */,
+				EBE38AA70E9B152501522731 /* HomeViewController.h */,
+				128EE4CA06FCE4DAB90AA865 /* HomeViewController.m */,
+				6207500348529269E54F4DF0 /* Info.plist */,
+				7E9AFEB605D4AF8A5CF5DC52 /* InterstitialViewController.m */,
+				13DD940889DDF7700FFF0F39 /* NativeViewController.m */,
+				F3BE247CBE4E37E7EFCA7E7F /* RewardViewController.m */,
+				183998622FA7F5BE1AD4B274 /* SplashViewController.m */,
+				CA26B83B856E9C33A5866F93 /* TemplateViewController.m */,
+				91C2DD6DACE92FDAAE2BACE0 /* main.m */,
+				FCDA4440C2694FE85AEF4B53 /* Assets.xcassets */,
+			);
+			path = adsetDemo;
+			sourceTree = "<group>";
+		};
+		392E50B3E2B80933CBBBBBBD /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				0E47FABFE3E744CFF5FDC262 /* iOS */,
+				44AE8E5666C31BA77E2601FE /* Pods_adsetDemo.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A020DB3DFD46E9DCC54A0E61 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B380B690FF2B8F8730AA30FA /* adsetDemo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D2D05A92A9CF51156A27FDF5 = {
+			isa = PBXGroup;
+			children = (
+				A020DB3DFD46E9DCC54A0E61 /* Products */,
+				392E50B3E2B80933CBBBBBBD /* Frameworks */,
+				237EC9E827E6179C697F8F41 /* adsetDemo */,
+				9E3BD891AC9652EF1F4D64A5 /* Podfile */,
+				1CE87DAC141F77009CE786A0 /* Pods */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		53B07D9B4AB8A1465C046BDC /* adsetDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6189D8952EDCA1794CC53621 /* Build configuration list for PBXNativeTarget "adsetDemo" */;
+			buildPhases = (
+				0FAD71C98F04CC4E26ADE968 /* [CP] Check Pods Manifest.lock */,
+				50D7CBCDF4A5D91BFE6EED16 /* Sources */,
+				6E75D0B6FAD82A85B96DF545 /* Frameworks */,
+				641B3919D4D34D34137286B6 /* Resources */,
+				450B6BF64AD96C5CF97907A6 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = adsetDemo;
+			productName = adsetDemo;
+			productReference = B380B690FF2B8F8730AA30FA /* adsetDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		90B08A58B46DE24A47D8EFF2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					53B07D9B4AB8A1465C046BDC = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 4CF8E6B3A81EFB860255431D /* Build configuration list for PBXProject "adsetDemo" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D2D05A92A9CF51156A27FDF5;
+			productRefGroup = A020DB3DFD46E9DCC54A0E61 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				53B07D9B4AB8A1465C046BDC /* adsetDemo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		641B3919D4D34D34137286B6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EC0FFA61F915575FED70FCB0 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		0FAD71C98F04CC4E26ADE968 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-adsetDemo-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		450B6BF64AD96C5CF97907A6 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-adsetDemo/Pods-adsetDemo-resources.sh",
+				"${PODS_ROOT}/Adset/Sources/AdsetResources/Resources/OSETSDK.bundle",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputPaths = (
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/OSETSDK.bundle",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-adsetDemo/Pods-adsetDemo-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		50D7CBCDF4A5D91BFE6EED16 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D229656BC477C6F1DC1E2EA3 /* AdExampleViewController.m in Sources */,
+				7C70BFDB143B21EE4D99B390 /* BannerViewController.m in Sources */,
+				5EDA75D011831C4F3649F978 /* HomeViewController.m in Sources */,
+				7B4527B77327D40DD7F8904F /* InterstitialViewController.m in Sources */,
+				A72E4F28B75BF72A9257EE3E /* NativeViewController.m in Sources */,
+				B1B10D7CD32610464E094F63 /* RewardViewController.m in Sources */,
+				4C35AF4B1B04E09D0F0BB581 /* SplashViewController.m in Sources */,
+				BC457B120CD13E508B6C2F24 /* TemplateViewController.m in Sources */,
+				B19FF2C062385F65385E2183 /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		73F540BB53A2C4343D2436BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 473724CDDE96526BA531794E /* Pods-adsetDemo.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = adsetDemo/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = adset.demo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7C07AC3DBF8CD8F9CB641246 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4B10D73004232F8A4F04E66A /* Pods-adsetDemo.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = adsetDemo/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = adset.demo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8670F63D8DB1C37A0429EFC0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C5B1F6537459B6F5F5FD7360 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4CF8E6B3A81EFB860255431D /* Build configuration list for PBXProject "adsetDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8670F63D8DB1C37A0429EFC0 /* Debug */,
+				C5B1F6537459B6F5F5FD7360 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6189D8952EDCA1794CC53621 /* Build configuration list for PBXNativeTarget "adsetDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				73F540BB53A2C4343D2436BD /* Release */,
+				7C07AC3DBF8CD8F9CB641246 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 90B08A58B46DE24A47D8EFF2 /* Project object */;
+}
