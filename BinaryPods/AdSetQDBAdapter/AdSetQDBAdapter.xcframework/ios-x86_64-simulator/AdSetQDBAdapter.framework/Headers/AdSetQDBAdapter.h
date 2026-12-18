@@ -1,0 +1,9 @@
+#import <Foundation/Foundation.h>
+#import <AdSetQDBAdapter/AdsetQDBInitializableAdapter.h>
+#import <AdSetQDBAdapter/AdsetQDBBaseAdAdapter.h>
+#import <AdSetQDBAdapter/AdsetQDBSplashAdAdapter.h>
+#import <AdSetQDBAdapter/AdsetQDBInterstitialAdAdapter.h>
+#import <AdSetQDBAdapter/AdsetQDBRewardedVideoAdAdapter.h>
+#import <AdSetQDBAdapter/AdsetQDBBannerAdAdapter.h>
+#import <AdSetQDBAdapter/AdsetQDBNativeAdAdapter.h>
+#import <AdSetQDBAdapter/AdsetQDBAdNativeDataAdapter.h>

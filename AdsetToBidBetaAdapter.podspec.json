@@ -1,0 +1,40 @@
+{
+  "name": "AdsetToBidBetaAdapter",
+  "version": "8.0.0.0",
+  "summary": "Adset BidBeta mediation adapter",
+  "description": "OSETSDK 是一个专业的广告聚合SDK，提供高效的广告展示和收益优化功能。",
+  "homepage": "https://github.com/OSETSDK/Adset",
+  "license": {
+    "type": "Apache-2.0",
+    "file": "Mediations/AdsetToBidBetaAdapter/LICENSE"
+  },
+  "authors": "OSETSDK",
+  "platforms": {
+    "ios": "13.0"
+  },
+  "static_framework": true,
+  "source": {
+    "git": "https://github.com/OSETSDK/Adset.git",
+    "tag": "AdsetToBidBetaAdapter-8.0.0.0"
+  },
+  "source_files": "Mediations/AdsetToBidBetaAdapter/AdsetToBidBetaAdapter/**/*.{h,m}",
+  "private_header_files": "Mediations/AdsetToBidBetaAdapter/AdsetToBidBetaAdapter/OSETToBidBiddingHelper.h",
+  "frameworks": [
+    "Foundation",
+    "UIKit",
+    "AdSupport",
+    "CoreTelephony",
+    "StoreKit",
+    "SystemConfiguration"
+  ],
+  "swift_versions": "5.0",
+  "dependencies": {
+    "Adset": [
+      ">= 8.0.0.0"
+    ],
+    "ToBid-iOS-Beta": [
+      ">= 5.2.0"
+    ]
+  },
+  "swift_version": "5.0"
+}

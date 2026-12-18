@@ -1,0 +1,38 @@
+{
+  "name": "AdSetQDCAdapter",
+  "version": "8.0.0.0",
+  "summary": "Adset 可选渠道适配器",
+  "description": "通过独立可选 Pod 为 Adset 聚合提供渠道广告接入能力，支持开屏、横幅、插屏、激励、模板和自渲染信息流。",
+  "homepage": "https://github.com/OSETSDK/Adset",
+  "license": {
+    "type": "MIT",
+    "file": "BinaryPods/AdSetQDCAdapter/LICENSE"
+  },
+  "authors": "OSETSDK",
+  "source": {
+    "git": "https://github.com/OSETSDK/Adset.git",
+    "tag": "AdSetQDCAdapter-8.0.0.0"
+  },
+  "platforms": {
+    "ios": "13.0"
+  },
+  "static_framework": true,
+  "module_name": "AdSetQDCAdapter",
+  "frameworks": [
+    "Foundation",
+    "UIKit"
+  ],
+  "libraries": "c++",
+  "dependencies": {
+    "Adset": [
+      ">= 8.0.0.0"
+    ],
+    "AdSetQDCAdSDK": [
+      ">= 7.7.4.32"
+    ]
+  },
+  "user_target_xcconfig": {
+    "OTHER_LDFLAGS": "$(inherited) -ObjC -fprofile-instr-generate"
+  },
+  "vendored_frameworks": "BinaryPods/AdSetQDCAdapter/AdSetQDCAdapter.xcframework"
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Adset",
+  "summary": "Adset iOS SDK",
+  "homepage": "https://github.com/OSETSDK/Adset",
+  "authors": "OSETSDK",
+  "license": {
+    "type": "MIT"
+  },
+  "platforms": {
+    "ios": "13.0"
+  },
+  "static_framework": true,
+  "module_name": "OSETSDK",
+  "frameworks": [
+    "Foundation",
+    "UIKit",
+    "WebKit",
+    "AVFoundation",
+    "CoreMotion",
+    "CoreLocation",
+    "CoreTelephony",
+    "SystemConfiguration",
+    "AdSupport",
+    "Security",
+    "StoreKit",
+    "Network",
+    "CFNetwork",
+    "CryptoKit"
+  ],
+  "libraries": [
+    "sqlite3",
+    "z"
+  ],
+  "user_target_xcconfig": {
+    "OTHER_LDFLAGS": "$(inherited) -ObjC",
+    "LIBRARY_SEARCH_PATHS": "$(inherited) \"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\" \"$(SDKROOT)/usr/lib/swift\""
+  },
+  "swift_versions": "5.0",
+  "swift_version": "5.0",
+  "version": "8.0.0.0",
+  "source": {
+    "git": "https://github.com/OSETSDK/Adset.git",
+    "tag": "Adset-8.0.0.0"
+  },
+  "vendored_frameworks": "SPM/Artifacts/OSETSDK.xcframework",
+  "resources": [
+    "Sources/AdsetResources/Resources/OSETSDK.bundle"
+  ],
+  "weak_frameworks": [
+    "AppTrackingTransparency"
+  ]
+}

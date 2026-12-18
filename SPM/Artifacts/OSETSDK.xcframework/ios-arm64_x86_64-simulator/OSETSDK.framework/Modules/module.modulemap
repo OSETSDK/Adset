@@ -1,0 +1,18 @@
+framework module OSETSDK {
+  umbrella header "OSETSDK.h"
+  explicit module Adapter {
+    header "OSETAdapter.h"
+    header "OSETAdapterLoadContext.h"
+    header "OSETChannelRegister.h"
+    header "OSETImageLoader.h"
+    header "OSETAdapterDisplayProtocol.h"
+    export *
+  }
+  export *
+  module * { export * }
+}
+
+module OSETSDK.Swift {
+  header "OSETSDK-Swift.h"
+  requires objc
+}

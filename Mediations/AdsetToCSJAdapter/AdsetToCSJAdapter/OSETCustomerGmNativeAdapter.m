@@ -1,0 +1,296 @@
+#import "OSETCustomerGmNativeAdapter.h"
+#import "OSETGmAdapterSupport.h"
+#import "OSETCustomerGmNativeAdData.h"
+#import "OSETCustomerGmNativeAdViewCreator.h"
+
+typedef NS_OPTIONS(NSUInteger, OSETGmExpressRenderState) {
+    OSETGmExpressRenderRequested = 1 << 0,
+    OSETGmExpressRenderReady = 1 << 1,
+};
+
+@interface OSETCustomerGmNativeAdapter () <OSETNativeAdDelegate, OSETNativeDataAdDelegate, OSETNativeAdRendererDelegate>
+@property (nonatomic, strong) OSETNativeAd *nativeAd;
+@property (nonatomic, strong) OSETNativeDataAd *nativeDataAd;
+@property (nonatomic, weak) UIViewController *viewController;
+@property (nonatomic, copy) NSArray<OSETBaseView *> *expressViews;
+/// 按视图身份记录本轮仍有效的模板，竞价回传仍使用原始视图数组。
+@property (nonatomic, strong) NSMapTable<OSETBaseView *, NSNumber *> *expressRenderStates;
+@property (nonatomic, copy) NSArray<OSETCustomerGmNativeAdViewCreator *> *nativeCreators;
+@property (nonatomic, assign) BOOL selfRendering;
+/** 当前自渲染加载指定的静音状态。 */
+@property (nonatomic, assign) BOOL nativeVideoMuted;
+@property (nonatomic, assign) BOOL loadFinished;
+@end
+
+@implementation OSETCustomerGmNativeAdapter
+
+- (void)clearAds {
+    self.nativeAd.delegate = nil;
+    self.nativeDataAd.delegate = nil;
+    NSArray *creators = self.nativeCreators;
+    self.nativeCreators = @[];
+    self.expressRenderStates = nil;
+    self.expressViews = @[];
+    self.viewController = nil;
+    self.nativeAd = nil;
+    self.nativeDataAd = nil;
+    for (OSETCustomerGmNativeAdViewCreator *creator in creators) { [creator invalidate]; }
+}
+
+- (OSETNativeDataAd *)newNativeDataAdWithSlotID:(NSString *)slotID size:(CGSize)size viewController:(UIViewController *)vc {
+    return [[OSETNativeDataAd alloc] initWithSlotId:slotID size:size rootViewController:vc];
+}
+- (OSETNativeAdRenderer *)newNativeRenderer { return [OSETNativeAdRenderer new]; }
+- (OSETNativeAd *)newNativeAdWithSlotID:(NSString *)slotID size:(CGSize)size viewController:(UIViewController *)vc {
+    return [[OSETNativeAd alloc] initWithSlotId:slotID size:size rootViewController:vc];
+}
+
+- (void)loadNativeAdWithSlotID:(NSString *)slotID andSize:(CGSize)size imageSize:(CGSize)imageSize parameter:(NSDictionary *)parameter {
+    [self clearAds];
+    self.loadFinished = NO;
+    NSDictionary *parameters = [parameter isKindOfClass:NSDictionary.class] ? parameter : nil;
+    id value = parameters[BUMAdLoadingParamExpressAdType];
+    NSInteger renderType = 0;
+    if (value) {
+        BOOL number = [value isKindOfClass:NSNumber.class];
+        BOOL string = [value isKindOfClass:NSString.class] && [@[@"0", @"1", @"2"] containsObject:value];
+        if (!number && !string) { [self failLoad:[self adapterError:@"无效的信息流渲染类型"]]; return; }
+        if (number && ![@[@0, @1, @2] containsObject:value]) { [self failLoad:[self adapterError:@"未知的信息流渲染类型"]]; return; }
+        renderType = [value integerValue];
+    }
+    // Preserve existing template behavior when GroMore does not distinguish render types.
+    self.selfRendering = renderType == 2;
+    UIViewController *vc = self.viewController ?: self.bridge.viewControllerForPresentingModalView;
+    id mute = parameters[BUMAdLoadingParamNAIsMute];
+    BOOL muted = [mute isKindOfClass:NSNumber.class] ? [mute boolValue] : YES;
+    self.nativeVideoMuted = muted;
+    if (self.selfRendering) {
+        self.nativeDataAd = [self newNativeDataAdWithSlotID:slotID size:size viewController:vc];
+        self.nativeDataAd.delegate = self;
+        [self.nativeDataAd loadAdData];
+    } else {
+        self.nativeAd = [self newNativeAdWithSlotID:slotID size:size viewController:vc];
+        self.nativeAd.delegate = self;
+        self.nativeAd.videoMuted = muted;
+        [self.nativeAd loadAdData];
+    }
+}
+
+- (NSError *)adapterError:(NSString *)message {
+    return [NSError errorWithDomain:@"OSETGroMoreNativeAdapter" code:72002 userInfo:@{NSLocalizedDescriptionKey: message}];
+}
+- (void)failLoad:(NSError *)error {
+    if (self.loadFinished) { return; }
+    self.loadFinished = YES;
+    [self.bridge nativeAd:self didLoadFailWithError:error];
+}
+
+- (void)nativeDataAdLoadSuccessWithNative:(id)nativeDataAd nativeDataObjects:(NSArray<OSETNativeDataAdObject *> *)objects {
+    OSETNativeDataAd *loadedAd = self.nativeDataAd;
+    if (!self.selfRendering || nativeDataAd != loadedAd || !loadedAd || self.loadFinished) { return; }
+    OSETNativeDataAdObject *data = [objects isKindOfClass:NSArray.class] ? objects.firstObject : nil;
+    if (![data isKindOfClass:OSETNativeDataAdObject.class] || !data.isAdValid) {
+        [self failLoad:[self adapterError:@"自渲染广告返回空素材或素材已失效"]]; return;
+    }
+    OSETCustomerGmNativeAdData *material = [[OSETCustomerGmNativeAdData alloc] initWithDataObject:data];
+    if (!data.isVideoAd && material.imageList.count == 0) {
+        [self failLoad:[self adapterError:@"图文广告没有可用的图片素材"]]; return;
+    }
+    OSETNativeAdRenderer *renderer = [self newNativeRenderer];
+    OSETCustomerGmNativeAdViewCreator *creator = [[OSETCustomerGmNativeAdViewCreator alloc] initWithDataObject:data loadedAd:loadedAd renderer:renderer muted:self.nativeVideoMuted];
+    renderer.delegate = self;
+    creator.viewController = self.viewController ?: self.bridge.viewControllerForPresentingModalView;
+    BUMMediatedNativeAd *ad = [BUMMediatedNativeAd new];
+    if (!ad) {
+        [creator invalidate];
+        [self failLoad:[self adapterError:@"聚合平台未创建自渲染广告对象"]];
+        return;
+    }
+    ad.data = material;
+    ad.viewCreator = creator;
+    ad.view = [UIView new];
+    ad.originMediatedNativeAd = data;
+    // Save ownership before the bridge can synchronously return bid/registration callbacks.
+    self.nativeCreators = @[creator];
+    self.loadFinished = YES;
+    [self.bridge nativeAd:self didLoadWithNativeAds:@[ad] exts:@[OSETGmLoadingExt(data.eCPM)]];
+}
+- (void)nativeDataAdFailedToLoad:(id)nativeDataAd error:(NSError *)error {
+    if (self.selfRendering && nativeDataAd == self.nativeDataAd) { [self failLoad:error]; }
+}
+
+- (OSETCustomerGmNativeAdViewCreator *)creatorForOrigin:(id)origin {
+    for (OSETCustomerGmNativeAdViewCreator *creator in self.nativeCreators) {
+        if (creator.dataObject == origin) { return creator; }
+    }
+    return nil;
+}
+- (OSETCustomerGmNativeAdViewCreator *)creatorForRenderer:(OSETNativeAdRenderer *)renderer {
+    for (OSETCustomerGmNativeAdViewCreator *creator in self.nativeCreators) {
+        if (creator.renderer == renderer) { return creator; }
+    }
+    return nil;
+}
+
+- (void)registerContainerView:(UIView *)containerView andClickableViews:(NSArray<UIView *> *)views forNativeAd:(id)nativeAd {
+    OSETCustomerGmNativeAdViewCreator *creator = [self creatorForOrigin:nativeAd];
+    if (!creator || creator.invalidated) { return; }
+    creator.viewController = creator.viewController ?: self.bridge.viewControllerForPresentingModalView;
+    [creator registerContainer:containerView clickableViews:views];
+}
+- (void)unregisterClickableViewsForNativeAd:(id)nativeAd {
+    [[self creatorForOrigin:nativeAd] unregisterViews];
+}
+- (void)setRootViewController:(UIViewController *)viewController forNativeAd:(id)nativeAd {
+    [self creatorForOrigin:nativeAd].viewController = viewController;
+}
+- (BUMMediatedAdStatus)mediatedAdStatusWithMediatedNativeAd:(BUMMediatedNativeAd *)ad {
+    OSETCustomerGmNativeAdViewCreator *creator = [self creatorForOrigin:ad.originMediatedNativeAd];
+    BUMMediatedAdStatus status = BUMMediatedAdStatusUnknown;
+    status.valid = creator && !creator.invalidated && creator.dataObject.isAdValid ? BUMMediatedAdStatusValueSure : BUMMediatedAdStatusValueDeny;
+    return status;
+}
+
+- (void)OSETNativeAdRendererWillExpose:(OSETNativeAdRenderer *)renderer {
+    OSETCustomerGmNativeAdViewCreator *creator = [self creatorForRenderer:renderer];
+    if (creator && !creator.invalidated && creator.registered) { [self.bridge nativeAd:self didVisibleWithMediatedNativeAd:creator.dataObject]; }
+}
+- (void)OSETNativeAdRendererDidClick:(OSETNativeAdRenderer *)renderer {
+    OSETCustomerGmNativeAdViewCreator *creator = [self creatorForRenderer:renderer];
+    if (creator && !creator.invalidated && creator.registered) { [self.bridge nativeAd:self didClickWithMediatedNativeAd:creator.dataObject]; }
+}
+- (void)OSETNativeAdRendererDidClose:(OSETNativeAdRenderer *)renderer {
+    OSETCustomerGmNativeAdViewCreator *creator = [self creatorForRenderer:renderer];
+    if (!creator || creator.invalidated || !creator.registered) { return; }
+    OSETNativeDataAdObject *origin = creator.dataObject;
+    [creator invalidate];
+    [self.bridge nativeAd:self dislikeWithMediatedNativeAd:origin closeReasons:@[]];
+}
+- (void)OSETNativeAdRendererDetailViewClosed:(OSETNativeAdRenderer *)renderer {
+    OSETCustomerGmNativeAdViewCreator *creator = [self creatorForRenderer:renderer];
+    if (creator && !creator.invalidated && creator.registered) { [self.bridge nativeAd:self didDismissFullScreenModalWithMediatedNativeAd:creator.dataObject]; }
+}
+- (void)OSETNativeAdRenderer:(OSETNativeAdRenderer *)renderer videoEvent:(OSETChannelVideoEvent)event duration:(int64_t)duration position:(int64_t)position error:(NSError *)error {
+    OSETCustomerGmNativeAdViewCreator *creator = [self creatorForRenderer:renderer];
+    if (!creator || creator.invalidated || !creator.registered) return;
+    switch (event) {
+        case OSETChannelVideoEventStart:
+        case OSETChannelVideoEventResume:
+            [self.bridge nativeAd:self videoStateDidChangedWithState:BUPlayerStatePlaying andNativeAd:creator.dataObject];
+            break;
+        case OSETChannelVideoEventPause:
+            [self.bridge nativeAd:self videoStateDidChangedWithState:BUPlayerStatePause andNativeAd:creator.dataObject];
+            break;
+        case OSETChannelVideoEventError:
+            [self.bridge nativeAd:self videoStateDidChangedWithState:BUPlayerStateFailed andNativeAd:creator.dataObject];
+            break;
+        case OSETChannelVideoEventComplete:
+            [self.bridge nativeAd:self videoDidPlayFinish:creator.dataObject];
+            break;
+        case OSETChannelVideoEventProgress:
+            break;
+    }
+}
+
+#pragma mark - Existing template path
+- (BUMMediatedAdStatus)mediatedAdStatusWithExpressView:(UIView *)view {
+    BUMMediatedAdStatus status = BUMMediatedAdStatusUnknown;
+    if (!NSThread.isMainThread) return status;
+    if (![self currentExpressViewForCallback:view]) status.valid = BUMMediatedAdStatusValueDeny;
+    return status;
+}
+- (void)nativeExpressAdLoadSuccessWithNative:(id)native nativeExpressViews:(NSArray *)values {
+    if (self.selfRendering || native != self.nativeAd || self.loadFinished) { return; }
+    NSMutableArray *views = [NSMutableArray array], *exts = [NSMutableArray array];
+    for (id view in ([values isKindOfClass:NSArray.class] ? values : @[])) {
+        if (![view isKindOfClass:OSETBaseView.class]) { continue; }
+        [views addObject:view]; [exts addObject:OSETGmLoadingExt([(OSETBaseView *)view eCPM])];
+    }
+    if (!views.count) { [self failLoad:[self adapterError:@"模板信息流返回空广告"]]; return; }
+    self.expressViews = views.copy;
+    self.expressRenderStates = [NSMapTable mapTableWithKeyOptions:NSPointerFunctionsObjectPointerPersonality
+                                                    valueOptions:NSPointerFunctionsStrongMemory];
+    for (OSETBaseView *view in self.expressViews) [self.expressRenderStates setObject:@0 forKey:view];
+    self.loadFinished = YES;
+    [self.bridge nativeAd:self didLoadWithExpressViews:self.expressViews exts:exts.copy];
+}
+- (void)nativeExpressAdFailedToLoad:(id)ad error:(NSError *)error {
+    if (!self.selfRendering && ad == self.nativeAd) { [self failLoad:error]; }
+}
+- (OSETBaseView *)currentExpressViewForCallback:(id)value {
+    if (self.selfRendering || ![value isKindOfClass:UIView.class]) return nil;
+    for (UIView *view=value;view;view=view.superview) {
+        if (![view isKindOfClass:OSETBaseView.class]) continue;
+        if ([self.expressRenderStates objectForKey:(OSETBaseView *)view]) return (OSETBaseView *)view;
+    }
+    return nil;
+}
+/** 平台请求和素材就绪可先后到达，两个条件均满足时通知一次。 */
+- (void)recordExpressRenderEvent:(OSETGmExpressRenderState)event view:(id)value {
+    if (!NSThread.isMainThread) {
+        dispatch_async(dispatch_get_main_queue(), ^{ [self recordExpressRenderEvent:event view:value]; });
+        return;
+    }
+    OSETBaseView *view = [self currentExpressViewForCallback:value];
+    if (!view) return;
+    OSETGmExpressRenderState state = [self.expressRenderStates objectForKey:view].unsignedIntegerValue;
+    if (state & event) return;
+    state |= event;
+    [self.expressRenderStates setObject:@(state) forKey:view];
+    if (state == (OSETGmExpressRenderRequested | OSETGmExpressRenderReady)) {
+        [self.bridge nativeAd:self renderSuccessWithExpressView:view];
+    }
+}
+- (void)nativeExpressAdRenderSuccess:(id)view {
+    [self recordExpressRenderEvent:OSETGmExpressRenderReady view:view];
+}
+- (void)nativeExpressAdFailedToRender:(id)value {
+    OSETBaseView *view=[self currentExpressViewForCallback:value];
+    if (!view) return;
+    OSETGmExpressRenderState state = [self.expressRenderStates objectForKey:view].unsignedIntegerValue;
+    [self.expressRenderStates removeObjectForKey:view];
+    if (state == (OSETGmExpressRenderRequested | OSETGmExpressRenderReady)) return;
+    [self.bridge nativeAd:self renderFailWithExpressView:view andError:[self adapterError:@"信息流渲染失败"]];
+}
+- (void)nativeExpressAdDidClick:(id)value {
+    OSETBaseView *view=[self currentExpressViewForCallback:value];
+    if (view) [self.bridge nativeAd:self didClickWithMediatedNativeAd:view];
+}
+- (void)nativeExpressAdDidClose:(id)value {
+    OSETBaseView *view=[self currentExpressViewForCallback:value];
+    if (!view) return;
+    [self.expressRenderStates removeObjectForKey:view];
+    [self.bridge nativeAd:self didCloseWithExpressView:view closeReasons:@[]];
+}
+- (void)nativeExpressAdDidExposured:(id)value {
+    OSETBaseView *view=[self currentExpressViewForCallback:value];
+    if (view) [self.bridge nativeAd:self didVisibleWithMediatedNativeAd:view];
+}
+- (void)renderForExpressAdView:(UIView *)value {
+    [self recordExpressRenderEvent:OSETGmExpressRenderRequested view:value];
+}
+- (void)setRootViewController:(UIViewController *)vc forExpressAdView:(UIView *)view {
+    if (![self currentExpressViewForCallback:view]) return;
+    self.viewController = vc; self.nativeAd.viewController = vc;
+}
+- (void)didReceiveBidResult:(BUMMediaBidResult *)result {
+    if (self.selfRendering) {
+        NSMutableArray *origins = [NSMutableArray array];
+        for (OSETCustomerGmNativeAdViewCreator *creator in self.nativeCreators) { [origins addObject:creator.dataObject]; }
+        OSETGmReportNativeDataBidResult(self.nativeDataAd, origins.copy, result);
+    } else {
+        OSETGmReportNativeBidResult(self.expressViews, result);
+    }
+}
+- (void)dealloc {
+    _nativeAd.delegate = nil; _nativeDataAd.delegate = nil;
+    NSArray *creators = _nativeCreators;
+    if (NSThread.isMainThread) {
+        for (OSETCustomerGmNativeAdViewCreator *creator in creators) { [creator invalidate]; }
+    } else {
+        dispatch_async(dispatch_get_main_queue(), ^{
+            for (OSETCustomerGmNativeAdViewCreator *creator in creators) { [creator invalidate]; }
+        });
+    }
+}
+@end

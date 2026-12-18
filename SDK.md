@@ -1,0 +1,38 @@
+# Adset iOS 8.0.0.0
+
+## CocoaPods
+
+```ruby
+source 'https://github.com/OSETSDK/AdsetSpecs.git'
+platform :ios, '13.0'
+use_frameworks! :linkage => :static
+
+target 'YourApp' do
+  pod 'Adset', '>= 8.0.0.0'
+end
+```
+
+用 `pod install --repo-update` 安装并打开工作区。Objective-C 使用 `#import <OSETSDK/OSETSDK.h>`，Swift 使用 `import OSETSDK`。保留宿主的 `-ObjC` 链接选项。
+
+主 SDK 包含奇点自有渠道。按需添加独立的渠道 Pod。四个渠道均以静态 XCFramework 提供，由 CocoaPods 安装配套的厂商 SDK。
+
+| 可选渠道 Pod | 厂商 Pod | 最低版本 |
+| --- | --- | --- |
+| AdSetQDBAdapter | AdSetQDBAdSDK | 8.1.0.1 |
+| AdSetQDCAdapter | AdSetQDCAdSDK | 7.7.4.32 |
+| AdSetQDFAdapter | AdSetQDFAdSDK | 1.1.41.0 |
+| AdSetQDIAdapter | AdSetQDIAdSDK | 6.5.91 |
+
+AdSetQDBAdSDK 8.1.0.1 支持 arm64 真机和 x86_64 模拟器。AdSetQDCAdSDK 7.7.4.32 需要 LLVM profile 运行库，适配器 Pod 已声明对应链接参数。
+
+## 通过其他聚合平台接入
+
+七个适配器均以源码提供。同一平台的不同版本只能选择一个。按对应平台文档配置自定义广告源。
+
+- ToBid [正式版](Mediations/AdsetToBidAdapter/README.md)、[Beta](Mediations/AdsetToBidBetaAdapter/README.md)、[RC](Mediations/AdsetToBidRCAdapter/README.md)
+- GroMore [Ads-CN](Mediations/AdsetToCSJAdapter/README.md)、[Ads-CN-Beta](Mediations/AdsetToGMAdapter/README.md)
+- [Taku](Mediations/AdsetToTakuAdapter/README.md)、[TopOn](Mediations/AdsetToTopOnAdapter/README.md)
+
+## 单独集成主 SDK
+
+Swift Package Manager 使用本仓库的 `Adset` 产品，标签 `8.0.0` 对应 SDK `8.0.0.0`。手动集成时添加 [OSETSDK.xcframework](SPM/Artifacts/OSETSDK.xcframework)，选择 Do Not Embed，并将 [OSETSDK.bundle](Sources/AdsetResources/Resources/OSETSDK.bundle) 加入宿主资源。系统库参考 [Podspec](Adset.podspec.json)。同一应用仅选一种方式集成主 SDK。
