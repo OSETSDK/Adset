@@ -62,7 +62,6 @@
     }
     if ([config[kBUMPrivacyLimitProgrammaticAds] isEqual:@1]) [OSETManager setProgramRecommendState:NO];
     if ([config[kBUMPrivacyCanLocation] isEqual:@0]) [OSETManager shareInstance].isEnableLocation = NO;
-    if ([config[kBUMPrivacyMotionInfo] isEqual:@"0"]) [OSETManager shareInstance].disableShake = YES;
 }
 
 - (nonnull NSMutableDictionary *)adnInitInfo {
