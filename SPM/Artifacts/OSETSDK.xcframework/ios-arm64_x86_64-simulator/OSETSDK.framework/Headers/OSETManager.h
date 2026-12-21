@@ -15,8 +15,6 @@ NS_ASSUME_NONNULL_BEGIN
 
 /** 聚合SDK入口，提供初始化、状态查询和运行设置。 */
 @interface OSETManager : NSObject
-/// 进程共享禁摇动开关，默认NO，可在初始化前后设置。
-@property (nonatomic, assign) BOOL disableShake;
 /// 接入方设置的个性化广告开关，默认YES。
 @property (nonatomic, assign) BOOL isEnablePersonalAds;
 /// 是否允许SDK主动获取系统定位，默认YES；不发起权限申请。

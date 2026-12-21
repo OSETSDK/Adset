@@ -33,8 +33,6 @@ typedef NS_ENUM(NSInteger, OSETSettingsLogLevel) {
 @property (atomic, assign) BOOL locationCollectionEnabled;
 /// 接入方提供的位置；禁止主动采集时使用，nil清空后使用零坐标。
 @property (atomic, copy, nullable) CLLocation *location;
-/// 全局禁摇开关，默认NO；与广告本地禁摇开关共同生效。
-@property (atomic, assign) BOOL disableShake;
 /// SDK日志总开关，默认YES。
 @property (atomic, assign) BOOL logsEnabled;
 /// 日志最低级别，Debug默认Debug，Release默认Error；编译期裁剪的日志无法恢复。
