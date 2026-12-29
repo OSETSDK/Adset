@@ -14,7 +14,7 @@ end
 
 用 `pod install --repo-update` 安装并打开工作区。Objective-C 使用 `#import <OSETSDK/OSETSDK.h>`，Swift 使用 `import OSETSDK`。保留宿主的 `-ObjC` 链接选项。
 
-主 SDK 包含奇点自有渠道。按需添加独立的渠道 Pod。四个渠道均以静态 XCFramework 提供，由 CocoaPods 安装配套的厂商 SDK。
+主 SDK 包含奇点自有渠道。按需添加独立的渠道 Pod。这些渠道均以静态 XCFramework 提供，由 CocoaPods 安装配套的厂商 SDK。
 
 | 可选渠道 Pod | 厂商 Pod | 最低版本 |
 | --- | --- | --- |
@@ -22,6 +22,14 @@ end
 | AdSetQDCAdapter | AdSetQDCAdSDK | 7.7.4.32 |
 | AdSetQDFAdapter | AdSetQDFAdSDK | 1.1.41.0 |
 | AdSetQDIAdapter | AdSetQDIAdSDK | 6.5.91 |
+| AdSetQDLAdapter | AdSetQDLAdSDK | 1.9.5.1 |
+
+接入海量 2 时，在同一个 target 中添加以下两行。适配器通过 `-ObjC` 自动注册，只需导入主 SDK。Banner 使用自渲染信息流广告位，最小尺寸为 320 × 70 pt。
+
+```ruby
+pod 'Adset', '8.0.0.0'
+pod 'AdSetQDLAdapter', '8.0.0.0'
+```
 
 AdSetQDBAdSDK 8.1.0.1 支持 arm64 真机和 x86_64 模拟器。AdSetQDCAdSDK 7.7.4.32 需要 LLVM profile 运行库，适配器 Pod 已声明对应链接参数。
 
