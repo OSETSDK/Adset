@@ -23,6 +23,9 @@ end
 | AdSetQDFAdapter | AdSetQDFAdSDK | 1.1.41.0 |
 | AdSetQDIAdapter | AdSetQDIAdSDK | 6.5.91 |
 | AdSetQDLAdapter | AdSetQDLAdSDK | 1.9.5.1 |
+| AdSetQDGAdapter（优优互联） | AdSetQDGAdCore | 202.4.0.2 |
+
+优优互联适配器精确依赖 Adset 8.0.0.0。接入时在宿主 target 中添加 `pod 'AdSetQDGAdapter', '8.0.0.0'`。Banner 使用自渲染信息流广告位，最小尺寸为 320 × 70 pt。
 
 接入海量 2 时，在同一个 target 中添加以下两行。适配器通过 `-ObjC` 自动注册，只需导入主 SDK。Banner 使用自渲染信息流广告位，最小尺寸为 320 × 70 pt。
 
