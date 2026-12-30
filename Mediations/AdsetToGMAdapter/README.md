@@ -1,6 +1,6 @@
 # AdsetToGMAdapter
 
-Adset 的 GroMore（Ads-CN-Beta） 适配器。Pod 修订版 `8.0.0.0.1`，最低支持 iOS 13.0。
+Adset 的 GroMore（Ads-CN-Beta） 适配器。版本 `8.0.0.0`，最低支持 iOS 13.0。
 
 ## Pod 接入
 
@@ -12,8 +12,8 @@ platform :ios, '13.0'
 use_frameworks! :linkage => :static
 
 target 'YourApp' do
-  pod 'AdSet', '>= 8.0.0.0'
-  pod 'AdsetToGMAdapter', '>= 8.0.0.0.1'
+  pod 'Adset', '>= 8.0.0.0'
+  pod 'AdsetToGMAdapter', '>= 8.0.0.0'
 end
 ```
 
@@ -25,7 +25,7 @@ end
 
 | Pod | 最低版本 |
 | --- | --- |
-| [AdSet](https://github.com/OSETSDK/Adset) | `8.0.0.0` |
+| [Adset](https://github.com/OSETSDK/Adset) | `8.0.0.0` |
 | `Ads-CN-Beta/CSJMediation` | `7.9.0.3` |
 
 `CSJMediation` 已间接依赖同版本 `BUAdSDK`，无需重复添加基础 SDK。

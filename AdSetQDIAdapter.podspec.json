@@ -1,6 +1,6 @@
 {
   "name": "AdSetQDIAdapter",
-  "version": "8.0.0.0.1",
+  "version": "8.0.0.0",
   "summary": "Adset 可选渠道适配器",
   "description": "通过独立可选 Pod 为 Adset 聚合提供渠道广告接入能力，支持开屏、横幅、插屏、激励、模板和自渲染信息流。",
   "homepage": "https://github.com/OSETSDK/Adset",
@@ -24,7 +24,7 @@
   ],
   "libraries": "c++",
   "dependencies": {
-    "AdSet": [
+    "Adset": [
       "= 8.0.0.0"
     ],
     "AdSetQDIAdSDK": [

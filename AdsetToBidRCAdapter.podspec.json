@@ -1,6 +1,6 @@
 {
   "name": "AdsetToBidRCAdapter",
-  "version": "8.0.0.0.1",
+  "version": "8.0.0.0",
   "summary": "Adset BidRC mediation adapter",
   "description": "OSETSDK 是一个专业的广告聚合SDK，提供高效的广告展示和收益优化功能。",
   "homepage": "https://github.com/OSETSDK/Adset",
@@ -29,7 +29,7 @@
   ],
   "swift_versions": "5.0",
   "dependencies": {
-    "AdSet": [
+    "Adset": [
       ">= 8.0.0.0"
     ],
     "ToBid-iOS-RC": [
