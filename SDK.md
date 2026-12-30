@@ -14,6 +14,8 @@ end
 
 用 `pod install --repo-update` 安装并打开工作区。Objective-C 使用 `#import <OSETSDK/OSETSDK.h>`，Swift 使用 `import OSETSDK`。保留宿主的 `-ObjC` 链接选项。
 
+从 `Adset` 迁移时，把 Podfile 中的主 Pod 改为 `AdSet`。已锁定适配器的项目也要把用到的适配器更新到 `8.0.0.0.1`，例如执行 `pod update AdSetQDIAdapter AdSetQDGAdapter --repo-update`。安装后可在 `Podfile.lock` 的 `SPEC REPOS` 中确认 `AdSet` 来自 `OSETSDK/AdsetSpecs`。
+
 主 SDK 包含奇点自有渠道。按需添加独立的渠道 Pod。这些渠道均以静态 XCFramework 提供，由 CocoaPods 安装配套的厂商 SDK。
 
 | 可选渠道 Pod | 厂商 Pod | 最低版本 |
