@@ -1,16 +1,16 @@
 PODS:
-  - Adset (8.0.0.0)
+  - AdSet (8.0.0.0)
 
 DEPENDENCIES:
-  - Adset (>= 8.0.0.0)
+  - AdSet (>= 8.0.0.0)
 
 SPEC REPOS:
   https://github.com/OSETSDK/AdsetSpecs.git:
-    - Adset
+    - AdSet
 
 SPEC CHECKSUMS:
-  Adset: 4ca6e6e002642b66e93b7cf87321ec791ac3b016
+  AdSet: 02f002ad9aea8554d142ed1c171929c72dcd2bfd
 
-PODFILE CHECKSUM: 882075b9e75603d4b233fc31c6b305a398beb446
+PODFILE CHECKSUM: 70596087949962cbc7559d248258891853482379
 
 COCOAPODS: 1.17.0

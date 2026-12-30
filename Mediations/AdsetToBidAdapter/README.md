@@ -1,6 +1,6 @@
 # AdsetToBidAdapter
 
-Adset 的 ToBid 正式版 适配器。版本 `8.0.0.0`，最低支持 iOS 13.0。
+Adset 的 ToBid 正式版 适配器。Pod 修订版 `8.0.0.0.1`，最低支持 iOS 13.0。
 
 ## Pod 接入
 
@@ -12,8 +12,8 @@ platform :ios, '13.0'
 use_frameworks! :linkage => :static
 
 target 'YourApp' do
-  pod 'Adset', '>= 8.0.0.0'
-  pod 'AdsetToBidAdapter', '>= 8.0.0.0'
+  pod 'AdSet', '>= 8.0.0.0'
+  pod 'AdsetToBidAdapter', '>= 8.0.0.0.1'
 end
 ```
 
@@ -25,7 +25,7 @@ end
 
 | Pod | 最低版本 |
 | --- | --- |
-| [Adset](https://github.com/OSETSDK/Adset) | `8.0.0.0` |
+| [AdSet](https://github.com/OSETSDK/Adset) | `8.0.0.0` |
 | `ToBid-iOS` | `5.10.3` |
 
 ## 自定义 ADN 配置

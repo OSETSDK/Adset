@@ -1,6 +1,6 @@
 # AdsetToTopOnAdapter
 
-Adset 的 TopOn 适配器。版本 `8.0.0.0`，最低支持 iOS 13.0。
+Adset 的 TopOn 适配器。Pod 修订版 `8.0.0.0.1`，最低支持 iOS 13.0。
 
 ## Pod 接入
 
@@ -12,8 +12,8 @@ platform :ios, '13.0'
 use_frameworks! :linkage => :static
 
 target 'YourApp' do
-  pod 'Adset', '>= 8.0.0.0'
-  pod 'AdsetToTopOnAdapter', '>= 8.0.0.0'
+  pod 'AdSet', '>= 8.0.0.0'
+  pod 'AdsetToTopOnAdapter', '>= 8.0.0.0.1'
   pod 'TPNMediationAdxSmartdigimktAdapter', '>= 6.5.85.2.1'
 end
 ```
@@ -24,7 +24,7 @@ end
 
 | Pod | 最低版本 |
 | --- | --- |
-| [Adset](https://github.com/OSETSDK/Adset) | `8.0.0.0` |
+| [AdSet](https://github.com/OSETSDK/Adset) | `8.0.0.0` |
 | `TPNiOS` | `6.6.11` |
 
 TPNiOS 6.6.11 初始化需要 ADX 组件及资源，以上示例同时引入 `TPNMediationAdxSmartdigimktAdapter`。
