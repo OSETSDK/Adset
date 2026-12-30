@@ -25,7 +25,7 @@
   "libraries": "c++",
   "dependencies": {
     "Adset": [
-      ">= 8.0.0.0"
+      "= 8.0.0.0"
     ],
     "AdSetQDCAdSDK": [
       ">= 7.7.4.32"
